@@ -1,0 +1,2 @@
+2025-08-13 11:34:00 | calculate_salary | args=() kwargs={'department': 'analytics'} | return=salary_ok:analytics
+2025-08-13 11:34:00 | get_employees | args=() kwargs={'active_only': False} | return=['Ivanov Ivan', 'Petrova Maria', 'Sidorov Pavel (inactive)']
